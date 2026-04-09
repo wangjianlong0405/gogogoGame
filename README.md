@@ -29,6 +29,8 @@ npm run server:dev
 | `npm run lint` | ESLint |
 | `npm run format` | Prettier 写入格式化 |
 
+向 `main` / `master` **推送**或 **Pull Request** 时，GitHub Actions 会依次执行 `npm run lint`、`npm test`、`npm run build`（见 [.github/workflows/ci.yml](./.github/workflows/ci.yml)）。
+
 ## 单仓库依赖：`server` 与 `src/go`
 
 `server/index.ts` 通过 **相对路径** 引用 `../src/go/GameSession` 与 `../src/net/protocol`。部署或打包时请 **始终保持仓库目录结构**，不要只拷贝 `server/` 目录单独发布，否则会丢失规则模块。若改为 npm workspace，可将共享代码抽到 packages 再双向依赖；当前设计是有意简化、保证前后端规则一致。
