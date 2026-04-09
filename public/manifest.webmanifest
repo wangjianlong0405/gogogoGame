@@ -1,0 +1,18 @@
+{
+  "name": "小棋童 · 围棋启蒙",
+  "short_name": "小棋童",
+  "description": "幼儿围棋教学与训练（9 路）",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#1e3a2f",
+  "theme_color": "#2d4a3e",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "pwa-icon.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

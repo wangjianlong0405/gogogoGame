@@ -1,0 +1,11 @@
+node_modules
+dist
+.DS_Store
+*.log
+.cursor/
+.ai-tracker/
+
+# 本地环境变量（勿提交）
+.env
+.env.local
+.env.*.local
